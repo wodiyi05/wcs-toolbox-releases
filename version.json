@@ -1,25 +1,25 @@
 {
-  "version": "15.10.28",
-  "notes": "历史按窗体分家（过程版本/SQL历史分离）＋循环执行页签按语句去重＋生成语句恒追加",
-  "publishedAt": "2026-12-03T09:55:54Z",
+  "version": "15.10.29",
+  "notes": "编辑器换文本后补全量重绘，修行号槽残片闪烁",
+  "publishedAt": "2026-12-03T12:24:43Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.28/WcsToolBox.jar",
-      "md5": "51e749d3b2cb2170da4ce5016374313e",
-      "size": 16728155
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.29/WcsToolBox.jar",
+      "md5": "9f058533a409b7f80fed96f8d75ffaef",
+      "size": 16728357
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.28/WcsToolBox.exe",
-      "md5": "05bfe75da8f22c29c12d3813639f8666",
-      "size": 16901723
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.29/WcsToolBox.exe",
+      "md5": "5061159829739c23413110d9a2fb166b",
+      "size": 16901925
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.28/WcsToolBox-Linux.jar",
-      "md5": "0165c008abadc4314fa4b5de58b4b287",
-      "size": 25421850
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.29/WcsToolBox-Linux.jar",
+      "md5": "c940bba1ec0fafef96f83f4adde72a9e",
+      "size": 25422052
     }
   }
 }
