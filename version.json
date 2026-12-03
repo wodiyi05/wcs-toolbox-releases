@@ -1,25 +1,25 @@
 {
-  "version": "15.10.26",
-  "notes": "V15.10.26：日志 SQL 编辑区补右键菜单；修改备注窗尺寸随字号档缩放；书签改编号语义（Ctrl+数字直达）",
-  "publishedAt": "2026-12-03T07:30:25Z",
+  "version": "15.10.27",
+  "notes": "V15.10.27：脚本编辑器撤销地板（载入后长按Ctrl+Z不再清空）；行号槽滚动同步修复；进制转换输入区补Ctrl+Z",
+  "publishedAt": "2026-12-03T08:21:48Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.26/WcsToolBox.jar",
-      "md5": "91e40a45e5f7b71a1e3f25611f76ff53",
-      "size": 16726189
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.27/WcsToolBox.jar",
+      "md5": "8c6d13c76542e39d5233fb6dfe77aff5",
+      "size": 16727729
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.26/WcsToolBox.exe",
-      "md5": "db0df6434e68fa819a4b09af689abac2",
-      "size": 16899757
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.27/WcsToolBox.exe",
+      "md5": "174c835e5a04c46e91e5d5dd7c9588ab",
+      "size": 16901297
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.26/WcsToolBox-Linux.jar",
-      "md5": "1e220f43b9601ac61d2aa72b665b5f59",
-      "size": 25419884
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.27/WcsToolBox-Linux.jar",
+      "md5": "4b456958556af0c77751ff5634a081a2",
+      "size": 25421424
     }
   }
 }
