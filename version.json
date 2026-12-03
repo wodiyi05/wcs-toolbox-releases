@@ -1,25 +1,25 @@
 {
-  "version": "15.10.29",
-  "notes": "编辑器换文本后补全量重绘，修行号槽残片闪烁",
-  "publishedAt": "2026-12-03T12:24:43Z",
+  "version": "15.10.30",
+  "notes": "关流异步化＋计时分段显示（执行/呈现）＋页签右键关闭全部",
+  "publishedAt": "2026-12-03T14:24:14Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.29/WcsToolBox.jar",
-      "md5": "9f058533a409b7f80fed96f8d75ffaef",
-      "size": 16728357
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.30/WcsToolBox.jar",
+      "md5": "fa270eb1e92fb1ed3f0a543cea656231",
+      "size": 16735086
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.29/WcsToolBox.exe",
-      "md5": "5061159829739c23413110d9a2fb166b",
-      "size": 16901925
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.30/WcsToolBox.exe",
+      "md5": "0aa2afe625b30d4480c4593a804b63f2",
+      "size": 16908654
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.29/WcsToolBox-Linux.jar",
-      "md5": "c940bba1ec0fafef96f83f4adde72a9e",
-      "size": 25422052
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.30/WcsToolBox-Linux.jar",
+      "md5": "f31a1d0a821554f242e71744e82d0976",
+      "size": 25428781
     }
   }
 }
