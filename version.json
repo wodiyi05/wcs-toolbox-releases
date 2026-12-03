@@ -1,25 +1,25 @@
 {
-  "version": "15.10.27",
-  "notes": "V15.10.27：脚本编辑器撤销地板（载入后长按Ctrl+Z不再清空）；行号槽滚动同步修复；进制转换输入区补Ctrl+Z",
-  "publishedAt": "2026-12-03T08:21:48Z",
+  "version": "15.10.28",
+  "notes": "历史按窗体分家（过程版本/SQL历史分离）＋循环执行页签按语句去重＋生成语句恒追加",
+  "publishedAt": "2026-12-03T09:55:54Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.27/WcsToolBox.jar",
-      "md5": "8c6d13c76542e39d5233fb6dfe77aff5",
-      "size": 16727729
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.28/WcsToolBox.jar",
+      "md5": "51e749d3b2cb2170da4ce5016374313e",
+      "size": 16728155
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.27/WcsToolBox.exe",
-      "md5": "174c835e5a04c46e91e5d5dd7c9588ab",
-      "size": 16901297
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.28/WcsToolBox.exe",
+      "md5": "05bfe75da8f22c29c12d3813639f8666",
+      "size": 16901723
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.27/WcsToolBox-Linux.jar",
-      "md5": "4b456958556af0c77751ff5634a081a2",
-      "size": 25421424
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.28/WcsToolBox-Linux.jar",
+      "md5": "0165c008abadc4314fa4b5de58b4b287",
+      "size": 25421850
     }
   }
 }
