@@ -1,25 +1,25 @@
 {
-  "version": "15.10.25",
-  "notes": "新增自动更新：顶栏右端「检查更新」按钮，启动自动检查、MD5 校验后自动替换并可回滚。",
-  "publishedAt": "2026-12-03T06:27:58Z",
+  "version": "15.10.26",
+  "notes": "V15.10.26：日志 SQL 编辑区补右键菜单；修改备注窗尺寸随字号档缩放；书签改编号语义（Ctrl+数字直达）",
+  "publishedAt": "2026-12-03T07:30:25Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.25/WcsToolBox.jar",
-      "md5": "1ae24346dc5964f4be837c3ad05112f1",
-      "size": 16721720
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.26/WcsToolBox.jar",
+      "md5": "91e40a45e5f7b71a1e3f25611f76ff53",
+      "size": 16726189
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.25/WcsToolBox.exe",
-      "md5": "4b6a24b3285f3a7a9cf51fc12030b64f",
-      "size": 16895288
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.26/WcsToolBox.exe",
+      "md5": "db0df6434e68fa819a4b09af689abac2",
+      "size": 16899757
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.25/WcsToolBox-Linux.jar",
-      "md5": "a7dc0e995085ee9e95a879f93a4a9f74",
-      "size": 25415415
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.26/WcsToolBox-Linux.jar",
+      "md5": "1e220f43b9601ac61d2aa72b665b5f59",
+      "size": 25419884
     }
   }
 }
