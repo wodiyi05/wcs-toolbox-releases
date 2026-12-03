@@ -1,25 +1,25 @@
 {
-  "version": "15.10.30",
-  "notes": "关流异步化＋计时分段显示（执行/呈现）＋页签右键关闭全部",
-  "publishedAt": "2026-12-03T14:24:14Z",
+  "version": "15.10.31",
+  "notes": "关流先取消再关闭，重复执行不再排空旧流",
+  "publishedAt": "2026-12-03T22:26:59Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.30/WcsToolBox.jar",
-      "md5": "fa270eb1e92fb1ed3f0a543cea656231",
-      "size": 16735086
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.31/WcsToolBox.jar",
+      "md5": "561a30372b1e5537c89ae135d1f50960",
+      "size": 16736136
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.30/WcsToolBox.exe",
-      "md5": "0aa2afe625b30d4480c4593a804b63f2",
-      "size": 16908654
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.31/WcsToolBox.exe",
+      "md5": "5fcfb98cdddd88b3f3f42a1e3d6f7f51",
+      "size": 16909704
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.30/WcsToolBox-Linux.jar",
-      "md5": "f31a1d0a821554f242e71744e82d0976",
-      "size": 25428781
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.31/WcsToolBox-Linux.jar",
+      "md5": "465bbcb6274aa9a3a62d9f47a146abcf",
+      "size": 25429831
     }
   }
 }
