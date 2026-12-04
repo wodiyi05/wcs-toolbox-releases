@@ -1,25 +1,25 @@
 {
-  "version": "15.10.39",
-  "notes": "放行主键列编辑（sys_role_menu 这类全列主键表也能改，撞键回滚报错）",
-  "publishedAt": "2026-12-04T07:50:48Z",
+  "version": "15.10.40",
+  "notes": "删除改为确认后立即落库、不再点提交；修改仍点提交",
+  "publishedAt": "2026-12-04T08:19:27Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.39/WcsToolBox.jar",
-      "md5": "1f6ae1bffe3e7507092c44d10c012230",
-      "size": 16736161
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.40/WcsToolBox.jar",
+      "md5": "eee1780cc699628319c74d3e854bda82",
+      "size": 16742582
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.39/WcsToolBox.exe",
-      "md5": "11b996ae088ce738403d8bc074873be3",
-      "size": 16909729
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.40/WcsToolBox.exe",
+      "md5": "98da1684cc2e0b7753e22c932254998c",
+      "size": 16916150
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.39/WcsToolBox-Linux.jar",
-      "md5": "dfddd969ea6880637cc04641804b65f9",
-      "size": 25429856
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.40/WcsToolBox-Linux.jar",
+      "md5": "7e7b088762c413020bdf92213f894af0",
+      "size": 25436277
     }
   }
 }
