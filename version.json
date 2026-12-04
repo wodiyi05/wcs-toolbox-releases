@@ -1,25 +1,25 @@
 {
-  "version": "15.10.36",
-  "notes": "过程窗参数格 OUTPUT 参数填值不再丢失＋结果网格与所有表单击即进编辑＋过程窗与 SQL 窗执行结果不再串窗＋数据页删除按钮恢复可用、支持多选行删除",
-  "publishedAt": "2026-12-04T06:57:02Z",
+  "version": "15.10.37",
+  "notes": "无主键表放行编辑已有行（与删除同一套定位口径，重复行改一行会被安全拒绝）",
+  "publishedAt": "2026-12-04T07:23:03Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.36/WcsToolBox.jar",
-      "md5": "f32259c35d8a63e9c97d761314a18b80",
-      "size": 16736300
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.37/WcsToolBox.jar",
+      "md5": "2468785ae62fa99ee0212adae05cd420",
+      "size": 16736171
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.36/WcsToolBox.exe",
-      "md5": "e0333c6e65d46d7a98a4dbd9442eb4da",
-      "size": 16909868
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.37/WcsToolBox.exe",
+      "md5": "2216867af232650b2c92cad3a3f06d74",
+      "size": 16909739
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.36/WcsToolBox-Linux.jar",
-      "md5": "7cda41f76808a41fd0dce08bcaa6f42f",
-      "size": 25429995
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.37/WcsToolBox-Linux.jar",
+      "md5": "b94a8119ac447391a7c2ee8010935bed",
+      "size": 25429866
     }
   }
 }
