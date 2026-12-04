@@ -1,25 +1,25 @@
 {
-  "version": "15.10.41",
-  "notes": "补行复制/粘贴：右键复制整行、粘贴插入同值新行（点提交落库）",
-  "publishedAt": "2026-12-04T09:03:37Z",
+  "version": "15.10.42",
+  "notes": "①结果网格＋/末行↓追加新行、移行自动提交落库，不可回写明示原因 ②结果网格删除补确认框（多行带行数）确认后即时落库 ③数据页编辑改移行自动提交：✓＝全量提交未落库修改、✗＝刷新丢弃未落库部分 ④结果网格回写放宽到数据页口径：无主键/全主键表可回写，聚合/多表关联在状态行明示只读原因 ⑤行复制/粘贴多行整块：行号槽拖拽多选、＊追加行原地展开、前N-1行当场落库回填自增号、末行移行提交",
+  "publishedAt": "2026-12-04T10:22:41Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.41/WcsToolBox.jar",
-      "md5": "1770cb6814318f221e158480e864bf50",
-      "size": 16746556
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.42/WcsToolBox.jar",
+      "md5": "7a40090b223416fc0e7f31022cccbfb5",
+      "size": 16757653
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.41/WcsToolBox.exe",
-      "md5": "61877376234f9b0a431fba0f6384efae",
-      "size": 16920124
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.42/WcsToolBox.exe",
+      "md5": "a16094f3ec19e81b8919973673468e0d",
+      "size": 16931221
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.41/WcsToolBox-Linux.jar",
-      "md5": "fb1953f26d5cc6826bf1b38284d0c0e8",
-      "size": 25440251
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.42/WcsToolBox-Linux.jar",
+      "md5": "7389b6534056e3bdc27eeb2de1dcd80b",
+      "size": 25451348
     }
   }
 }
