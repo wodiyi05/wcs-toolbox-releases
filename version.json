@@ -1,25 +1,25 @@
 {
-  "version": "15.10.40",
-  "notes": "删除改为确认后立即落库、不再点提交；修改仍点提交",
-  "publishedAt": "2026-12-04T08:19:27Z",
+  "version": "15.10.41",
+  "notes": "补行复制/粘贴：右键复制整行、粘贴插入同值新行（点提交落库）",
+  "publishedAt": "2026-12-04T09:03:37Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.40/WcsToolBox.jar",
-      "md5": "eee1780cc699628319c74d3e854bda82",
-      "size": 16742582
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.41/WcsToolBox.jar",
+      "md5": "1770cb6814318f221e158480e864bf50",
+      "size": 16746556
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.40/WcsToolBox.exe",
-      "md5": "98da1684cc2e0b7753e22c932254998c",
-      "size": 16916150
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.41/WcsToolBox.exe",
+      "md5": "61877376234f9b0a431fba0f6384efae",
+      "size": 16920124
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.40/WcsToolBox-Linux.jar",
-      "md5": "7e7b088762c413020bdf92213f894af0",
-      "size": 25436277
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.41/WcsToolBox-Linux.jar",
+      "md5": "fb1953f26d5cc6826bf1b38284d0c0e8",
+      "size": 25440251
     }
   }
 }
