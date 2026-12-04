@@ -1,25 +1,25 @@
 {
-  "version": "15.10.35",
-  "notes": "对象列表名字格恢复单击选中行（撤回单击进文本态），参数格全选替换保留＋全程序选中行颜色改浅蓝（对原版）＋选中参数行/数据格单击即进编辑",
-  "publishedAt": "2026-12-04T05:35:07Z",
+  "version": "15.10.36",
+  "notes": "过程窗参数格 OUTPUT 参数填值不再丢失＋结果网格与所有表单击即进编辑＋过程窗与 SQL 窗执行结果不再串窗＋数据页删除按钮恢复可用、支持多选行删除",
+  "publishedAt": "2026-12-04T06:57:02Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.35/WcsToolBox.jar",
-      "md5": "266f35330909df0815653b2bd440ac13",
-      "size": 16735507
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.36/WcsToolBox.jar",
+      "md5": "f32259c35d8a63e9c97d761314a18b80",
+      "size": 16736300
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.35/WcsToolBox.exe",
-      "md5": "a6541497adfe33b90b411082db85cfa8",
-      "size": 16909075
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.36/WcsToolBox.exe",
+      "md5": "e0333c6e65d46d7a98a4dbd9442eb4da",
+      "size": 16909868
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.35/WcsToolBox-Linux.jar",
-      "md5": "f04777463c2ee9e4f6e685744a9dea53",
-      "size": 25429202
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.36/WcsToolBox-Linux.jar",
+      "md5": "7cda41f76808a41fd0dce08bcaa6f42f",
+      "size": 25429995
     }
   }
 }
