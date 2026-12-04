@@ -1,25 +1,25 @@
 {
-  "version": "15.10.33",
-  "notes": "函数/过程执行返回NULL时清掉参数格旧值＋对象列表复制改为纯名字（名字格可拖选子串复制）＋记事本双击选行不再多含换行＋文本编辑文档页签字号加大",
-  "publishedAt": "2026-12-04T03:08:01Z",
+  "version": "15.10.34",
+  "notes": "参数格输入改为进入编辑全选原值、打字直接替换，与数据网格一致＋对象列表名字格单击进入文本选择、可拖选任意一段复制",
+  "publishedAt": "2026-12-04T04:12:51Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.33/WcsToolBox.jar",
-      "md5": "e762b20ce7540f60a47260b59a2c8fa6",
-      "size": 16734049
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.34/WcsToolBox.jar",
+      "md5": "b72640ac269a3d21b294bf1fb6a6d903",
+      "size": 16735355
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.33/WcsToolBox.exe",
-      "md5": "40a8572420663b5b432c632596455368",
-      "size": 16907617
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.34/WcsToolBox.exe",
+      "md5": "a744ee0095b0ee5d93769bb256d1c68a",
+      "size": 16908923
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.33/WcsToolBox-Linux.jar",
-      "md5": "d434dd09bc9ce933f653285f94230a70",
-      "size": 25427744
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.34/WcsToolBox-Linux.jar",
+      "md5": "9d9df1dccc9eda116e4778d77fd28c12",
+      "size": 25429050
     }
   }
 }
