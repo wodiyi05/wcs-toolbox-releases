@@ -1,25 +1,25 @@
 {
-  "version": "15.10.38",
-  "notes": "修复 SQL 窗结果页签点 × 关不掉",
-  "publishedAt": "2026-12-04T07:40:58Z",
+  "version": "15.10.39",
+  "notes": "放行主键列编辑（sys_role_menu 这类全列主键表也能改，撞键回滚报错）",
+  "publishedAt": "2026-12-04T07:50:48Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.38/WcsToolBox.jar",
-      "md5": "18d88a914469d7a08a77f4ebbc71c414",
-      "size": 16736163
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.39/WcsToolBox.jar",
+      "md5": "1f6ae1bffe3e7507092c44d10c012230",
+      "size": 16736161
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.38/WcsToolBox.exe",
-      "md5": "33165f94b2f05e53d8c6f16d905417ff",
-      "size": 16909731
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.39/WcsToolBox.exe",
+      "md5": "11b996ae088ce738403d8bc074873be3",
+      "size": 16909729
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.38/WcsToolBox-Linux.jar",
-      "md5": "55c4dad0cceb4f4c1391ab7b5f3f052c",
-      "size": 25429858
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.39/WcsToolBox-Linux.jar",
+      "md5": "dfddd969ea6880637cc04641804b65f9",
+      "size": 25429856
     }
   }
 }
