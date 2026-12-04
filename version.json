@@ -1,25 +1,25 @@
 {
-  "version": "15.10.37",
-  "notes": "无主键表放行编辑已有行（与删除同一套定位口径，重复行改一行会被安全拒绝）",
-  "publishedAt": "2026-12-04T07:23:03Z",
+  "version": "15.10.38",
+  "notes": "修复 SQL 窗结果页签点 × 关不掉",
+  "publishedAt": "2026-12-04T07:40:58Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.37/WcsToolBox.jar",
-      "md5": "2468785ae62fa99ee0212adae05cd420",
-      "size": 16736171
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.38/WcsToolBox.jar",
+      "md5": "18d88a914469d7a08a77f4ebbc71c414",
+      "size": 16736163
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.37/WcsToolBox.exe",
-      "md5": "2216867af232650b2c92cad3a3f06d74",
-      "size": 16909739
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.38/WcsToolBox.exe",
+      "md5": "33165f94b2f05e53d8c6f16d905417ff",
+      "size": 16909731
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.37/WcsToolBox-Linux.jar",
-      "md5": "b94a8119ac447391a7c2ee8010935bed",
-      "size": 25429866
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.38/WcsToolBox-Linux.jar",
+      "md5": "55c4dad0cceb4f4c1391ab7b5f3f052c",
+      "size": 25429858
     }
   }
 }
