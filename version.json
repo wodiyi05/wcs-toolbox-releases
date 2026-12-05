@@ -1,25 +1,25 @@
 {
-  "version": "15.10.45",
-  "notes": "字号两档调大：标准 1.1、大 1.25（旧存值按档位自动吸附迁移，切换仍即时保存、下次打开按保存值恢复）。备注编辑窗补字段导航：从表字段格与全库字段总表打开时可用 |◀ ◀ ▶ ▶| 在当前可见字段间步进连改，确认后不关窗、翻页遇未确认修改会先询问，保存按钮改名「确认(Q)」。独立版 MsSqlTool 同步标 V1.7.62。",
-  "publishedAt": "2026-12-05T03:02:39Z",
+  "version": "15.10.46",
+  "notes": "备注导航窗顶部四个导航钮改为平分窗体宽度铺满整行。",
+  "publishedAt": "2026-12-05T03:17:22Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.45/WcsToolBox.jar",
-      "md5": "69ccfc8fea91a09c9e9bc28810a7341c",
-      "size": 16791700
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.46/WcsToolBox.jar",
+      "md5": "eb420479d3662e14dfc532f44c407437",
+      "size": 16780107
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.45/WcsToolBox.exe",
-      "md5": "9285bf360096c591c8e638285aaa418a",
-      "size": 16965268
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.46/WcsToolBox.exe",
+      "md5": "aecb4113f257eb35efe8ac15ab9c6b59",
+      "size": 16953675
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.45/WcsToolBox-Linux.jar",
-      "md5": "1245a6ce45467d3cfe7d666379bb2b00",
-      "size": 25485395
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.46/WcsToolBox-Linux.jar",
+      "md5": "fe265ba7de4ddb9ef27fca9d708ab43a",
+      "size": 25473802
     }
   }
 }
