@@ -1,25 +1,25 @@
 {
-  "version": "15.10.42",
-  "notes": "①结果网格＋/末行↓追加新行、移行自动提交落库，不可回写明示原因 ②结果网格删除补确认框（多行带行数）确认后即时落库 ③数据页编辑改移行自动提交：✓＝全量提交未落库修改、✗＝刷新丢弃未落库部分 ④结果网格回写放宽到数据页口径：无主键/全主键表可回写，聚合/多表关联在状态行明示只读原因 ⑤行复制/粘贴多行整块：行号槽拖拽多选、＊追加行原地展开、前N-1行当场落库回填自增号、末行移行提交",
-  "publishedAt": "2026-12-04T10:22:41Z",
+  "version": "15.10.43",
+  "notes": "1. 参数格编辑时序根治：点已选中行的参数值格必进编辑、三处参数格同修，焦点改状态判定不再靠时间窗；2. 单击编辑偶发写花根治（约四十次一次）：编辑会话被选区回声误杀后重开是总根因，现行保留会话＋发起按键状态识别，220 次真实点击采样零写花；3. 移行自动提交补排空：前一批提交未完时新改动不再被静默搁置；4. 带 rowversion 列的表粘贴新行可正常落库（此前报 273 错）；5. 数据页与结果网格末行按 ↓ 一拍出新行（原两拍），含多选 lead 行判定、行号槽焦点、提交闸门、排序钉末位、过滤放行新行、摘除后页脚与行号槽计数同步；另修排序悬置态摘除触发的排序器越界；6. 参数格右键换成与数据页相同的整套网格菜单，编辑态下剪贴／复制／粘贴／删除／全选作用于编辑框；7. 其余无自有菜单的表格（分组统计、自备／函数列表、连接历史、选库、SQL 历史、列设置、备注、同名检查、记录统计、生成 SQL）一并补齐整套右键菜单",
+  "publishedAt": "2026-12-04T13:34:23Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.42/WcsToolBox.jar",
-      "md5": "7a40090b223416fc0e7f31022cccbfb5",
-      "size": 16757653
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.43/WcsToolBox.jar",
+      "md5": "5fde1efb30ab642ac1bd0f88b7efae81",
+      "size": 16764337
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.42/WcsToolBox.exe",
-      "md5": "a16094f3ec19e81b8919973673468e0d",
-      "size": 16931221
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.43/WcsToolBox.exe",
+      "md5": "bec11038c2ab17de06626c29b1dfdba4",
+      "size": 16937905
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.42/WcsToolBox-Linux.jar",
-      "md5": "7389b6534056e3bdc27eeb2de1dcd80b",
-      "size": 25451348
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.43/WcsToolBox-Linux.jar",
+      "md5": "e13b87ce026d127319d865ef05e072ae",
+      "size": 25458032
     }
   }
 }
