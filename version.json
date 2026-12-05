@@ -1,25 +1,25 @@
 {
-  "version": "15.10.43",
-  "notes": "1. 参数格编辑时序根治：点已选中行的参数值格必进编辑、三处参数格同修，焦点改状态判定不再靠时间窗；2. 单击编辑偶发写花根治（约四十次一次）：编辑会话被选区回声误杀后重开是总根因，现行保留会话＋发起按键状态识别，220 次真实点击采样零写花；3. 移行自动提交补排空：前一批提交未完时新改动不再被静默搁置；4. 带 rowversion 列的表粘贴新行可正常落库（此前报 273 错）；5. 数据页与结果网格末行按 ↓ 一拍出新行（原两拍），含多选 lead 行判定、行号槽焦点、提交闸门、排序钉末位、过滤放行新行、摘除后页脚与行号槽计数同步；另修排序悬置态摘除触发的排序器越界；6. 参数格右键换成与数据页相同的整套网格菜单，编辑态下剪贴／复制／粘贴／删除／全选作用于编辑框；7. 其余无自有菜单的表格（分组统计、自备／函数列表、连接历史、选库、SQL 历史、列设置、备注、同名检查、记录统计、生成 SQL）一并补齐整套右键菜单",
-  "publishedAt": "2026-12-04T13:34:23Z",
+  "version": "15.10.44",
+  "notes": "参数格区分输入/输出参数：输出参数名加粗、名字后带橙色 OUT 小标签（存储过程窗参数格、SQL 窗绑定参数格、执行存储过程对话框三处同改，只改显示、复制与脚本生成仍是纯参数名）",
+  "publishedAt": "2026-12-05T00:54:58Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.43/WcsToolBox.jar",
-      "md5": "5fde1efb30ab642ac1bd0f88b7efae81",
-      "size": 16764337
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.44/WcsToolBox.jar",
+      "md5": "8cf27311f26cf4accf337c395582dae5",
+      "size": 16767092
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.43/WcsToolBox.exe",
-      "md5": "bec11038c2ab17de06626c29b1dfdba4",
-      "size": 16937905
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.44/WcsToolBox.exe",
+      "md5": "23d6ed3a025b72dd17b371bfc5b23d0f",
+      "size": 16940660
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.43/WcsToolBox-Linux.jar",
-      "md5": "e13b87ce026d127319d865ef05e072ae",
-      "size": 25458032
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.44/WcsToolBox-Linux.jar",
+      "md5": "f302c85afd48ffc817042bd351a0918a",
+      "size": 25460787
     }
   }
 }
