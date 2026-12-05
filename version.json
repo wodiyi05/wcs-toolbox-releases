@@ -1,25 +1,25 @@
 {
-  "version": "15.10.46",
-  "notes": "备注导航窗顶部四个导航钮改为平分窗体宽度铺满整行。",
-  "publishedAt": "2026-12-05T03:17:22Z",
+  "version": "15.10.47",
+  "notes": "备注导航窗四个导航钮的箭头改为自绘图形，修复真机上箭头显示为方框的问题。",
+  "publishedAt": "2026-12-05T07:43:22Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.46/WcsToolBox.jar",
-      "md5": "eb420479d3662e14dfc532f44c407437",
-      "size": 16780107
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.47/WcsToolBox.jar",
+      "md5": "39ade6313a605ed486f6839d959692e4",
+      "size": 16781435
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.46/WcsToolBox.exe",
-      "md5": "aecb4113f257eb35efe8ac15ab9c6b59",
-      "size": 16953675
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.47/WcsToolBox.exe",
+      "md5": "726291c4cbe2c2a29c975a81ea2b9db0",
+      "size": 16955003
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.46/WcsToolBox-Linux.jar",
-      "md5": "fe265ba7de4ddb9ef27fca9d708ab43a",
-      "size": 25473802
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.47/WcsToolBox-Linux.jar",
+      "md5": "fe8eb9df4389a4d288762aa5fc019f06",
+      "size": 25475130
     }
   }
 }
