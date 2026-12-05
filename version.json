@@ -1,25 +1,25 @@
 {
-  "version": "15.10.48",
-  "notes": "字号根治：顶栏字号档位改为把真实倍率传给全部模块，MsSqlTool、进制转换、PLC模拟、文本编辑的字号统一按基准×倍率缩放，修复大档在 MsSqlTool 与进制转换窗没生效的问题；切档改为单遍应用加整树重排。",
-  "publishedAt": "2026-12-05T08:42:04Z",
+  "version": "15.10.49",
+  "notes": "参数输入/输出区分改选方案2：方向列显示IN/OUT徽标（输入灰色IN、输出橙色OUT），参数名列恢复普通显示；仅改显示，参数模型、复制与EXEC脚本生成不变。",
+  "publishedAt": "2026-12-05T10:15:58Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.48/WcsToolBox.jar",
-      "md5": "3292c74fcb9d9ef10728dbdab2618109",
-      "size": 16782887
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.49/WcsToolBox.jar",
+      "md5": "efd7745c7f0392f88d992b5b19b6d7de",
+      "size": 16785526
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.48/WcsToolBox.exe",
-      "md5": "4cfc4e8acb3c9287e19daf2580c31cdc",
-      "size": 16956455
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.49/WcsToolBox.exe",
+      "md5": "d57e7f04b27594d35f8f1479342c45de",
+      "size": 16959094
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.48/WcsToolBox-Linux.jar",
-      "md5": "4eb4b1dd61eb08107a6a908b67176de7",
-      "size": 25476582
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.49/WcsToolBox-Linux.jar",
+      "md5": "4f32d260715ee01c9007c5b61036fe06",
+      "size": 25479221
     }
   }
 }
