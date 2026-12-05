@@ -1,25 +1,25 @@
 {
-  "version": "15.10.44",
-  "notes": "参数格区分输入/输出参数：输出参数名加粗、名字后带橙色 OUT 小标签（存储过程窗参数格、SQL 窗绑定参数格、执行存储过程对话框三处同改，只改显示、复制与脚本生成仍是纯参数名）",
-  "publishedAt": "2026-12-05T00:54:58Z",
+  "version": "15.10.45",
+  "notes": "字号两档调大：标准 1.1、大 1.25（旧存值按档位自动吸附迁移，切换仍即时保存、下次打开按保存值恢复）。备注编辑窗补字段导航：从表字段格与全库字段总表打开时可用 |◀ ◀ ▶ ▶| 在当前可见字段间步进连改，确认后不关窗、翻页遇未确认修改会先询问，保存按钮改名「确认(Q)」。独立版 MsSqlTool 同步标 V1.7.62。",
+  "publishedAt": "2026-12-05T03:02:39Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.44/WcsToolBox.jar",
-      "md5": "8cf27311f26cf4accf337c395582dae5",
-      "size": 16767092
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.45/WcsToolBox.jar",
+      "md5": "69ccfc8fea91a09c9e9bc28810a7341c",
+      "size": 16791700
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.44/WcsToolBox.exe",
-      "md5": "23d6ed3a025b72dd17b371bfc5b23d0f",
-      "size": 16940660
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.45/WcsToolBox.exe",
+      "md5": "9285bf360096c591c8e638285aaa418a",
+      "size": 16965268
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.44/WcsToolBox-Linux.jar",
-      "md5": "f302c85afd48ffc817042bd351a0918a",
-      "size": 25460787
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.45/WcsToolBox-Linux.jar",
+      "md5": "1245a6ce45467d3cfe7d666379bb2b00",
+      "size": 25485395
     }
   }
 }
