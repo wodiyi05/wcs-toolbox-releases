@@ -1,25 +1,25 @@
 {
-  "version": "15.10.49",
-  "notes": "参数输入/输出区分改选方案2：方向列显示IN/OUT徽标（输入灰色IN、输出橙色OUT），参数名列恢复普通显示；仅改显示，参数模型、复制与EXEC脚本生成不变。",
-  "publishedAt": "2026-12-05T10:15:58Z",
+  "version": "15.10.50",
+  "notes": "页签右键菜单「弹出为独立窗口」去掉方框字形前缀改纯文本（修复真机微软雅黑缺字显方框），并横扫同类装饰字形：存储过程窗分拆执行提示去掉带圈数字。",
+  "publishedAt": "2026-12-05T11:24:41Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.49/WcsToolBox.jar",
-      "md5": "efd7745c7f0392f88d992b5b19b6d7de",
-      "size": 16785526
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.50/WcsToolBox.jar",
+      "md5": "2139a5e9b0bde02c403975435b8c8b5b",
+      "size": 16785506
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.49/WcsToolBox.exe",
-      "md5": "d57e7f04b27594d35f8f1479342c45de",
-      "size": 16959094
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.50/WcsToolBox.exe",
+      "md5": "631b4a49a537007af44e51171550d017",
+      "size": 16959074
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.49/WcsToolBox-Linux.jar",
-      "md5": "4f32d260715ee01c9007c5b61036fe06",
-      "size": 25479221
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.50/WcsToolBox-Linux.jar",
+      "md5": "86e8783f896ea37b321739b3e9eca063",
+      "size": 25479201
     }
   }
 }
