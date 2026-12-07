@@ -1,25 +1,25 @@
 {
-  "version": "15.10.51",
-  "notes": "参数格悬停显示完整值（原版同款）；各网格最后一列右侧空白区右键补齐整套菜单",
-  "publishedAt": "2026-12-07T02:16:47Z",
+  "version": "15.10.52",
+  "notes": "参数格悬停提示自动换行、宽度跟随所在列宽，长值完整显示；自适应宽度后最后一列撑满表格、右侧不再留白",
+  "publishedAt": "2026-12-07T03:41:29Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.51/WcsToolBox.jar",
-      "md5": "13dc9bc79cce14d1085a24650c1d9328",
-      "size": 16790626
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.52/WcsToolBox.jar",
+      "md5": "d6555315a3681085bc744513d7f5511b",
+      "size": 16791777
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.51/WcsToolBox.exe",
-      "md5": "3a9a9a3ea7fc1eb2d9fe0e090e706d0a",
-      "size": 16964194
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.52/WcsToolBox.exe",
+      "md5": "42d46a214490f035193d247ab7d33329",
+      "size": 16965345
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.51/WcsToolBox-Linux.jar",
-      "md5": "0ac682178ba28ee69bf359d4d7014035",
-      "size": 25484321
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.52/WcsToolBox-Linux.jar",
+      "md5": "8e38a0fcfe9c8c6222680e1d1b5f1ea1",
+      "size": 25485472
     }
   }
 }
