@@ -1,25 +1,25 @@
 {
-  "version": "15.10.53",
-  "notes": "自适应宽度撑满仅保留在三处参数格（存储过程参数格、执行存储过程对话框、SQL 窗绑定参数格）；表的字段列表、数据页、SQL 结果网格的「自适应宽度」恢复为只按内容定宽、最后一列不再拉宽。参数格悬停提示自动换行不变。",
-  "publishedAt": "2026-12-07T05:47:01Z",
+  "version": "15.10.54",
+  "notes": "网格过滤支持比较符：在任意网格的过滤框中，输入以比较符开头且后面是数字的条件（如 >1、>=2、<5、=3、<>1）时，数字列按数值大小过滤（修复分组统计「个数」列输 >1 结果全空的问题）；不带比较符的输入仍是原来的包含匹配，文字列行为不变。",
+  "publishedAt": "2026-12-07T07:51:43Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.53/WcsToolBox.jar",
-      "md5": "9f28b80d7b6059523f73a17e3c8b75a8",
-      "size": 16792063
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.54/WcsToolBox.jar",
+      "md5": "5e1fe48b6ffb34d29af100b8e340c4b4",
+      "size": 16792926
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.53/WcsToolBox.exe",
-      "md5": "de91976543e17ba3f66f7d7cb55e317a",
-      "size": 16965631
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.54/WcsToolBox.exe",
+      "md5": "789ff0c66912f05ca13a0cbf54547f4a",
+      "size": 16966494
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.53/WcsToolBox-Linux.jar",
-      "md5": "6b11f6631d2fd88d8b7437efc6b8f34f",
-      "size": 25485758
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.54/WcsToolBox-Linux.jar",
+      "md5": "66767b167bef513dcceb1999f2a15ea7",
+      "size": 25486621
     }
   }
 }
