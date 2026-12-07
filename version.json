@@ -1,25 +1,25 @@
 {
-  "version": "15.10.50",
-  "notes": "页签右键菜单「弹出为独立窗口」去掉方框字形前缀改纯文本（修复真机微软雅黑缺字显方框），并横扫同类装饰字形：存储过程窗分拆执行提示去掉带圈数字。",
-  "publishedAt": "2026-12-05T11:24:41Z",
+  "version": "15.10.51",
+  "notes": "参数格悬停显示完整值（原版同款）；各网格最后一列右侧空白区右键补齐整套菜单",
+  "publishedAt": "2026-12-07T02:16:47Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.50/WcsToolBox.jar",
-      "md5": "2139a5e9b0bde02c403975435b8c8b5b",
-      "size": 16785506
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.51/WcsToolBox.jar",
+      "md5": "13dc9bc79cce14d1085a24650c1d9328",
+      "size": 16790626
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.50/WcsToolBox.exe",
-      "md5": "631b4a49a537007af44e51171550d017",
-      "size": 16959074
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.51/WcsToolBox.exe",
+      "md5": "3a9a9a3ea7fc1eb2d9fe0e090e706d0a",
+      "size": 16964194
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.50/WcsToolBox-Linux.jar",
-      "md5": "86e8783f896ea37b321739b3e9eca063",
-      "size": 25479201
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.51/WcsToolBox-Linux.jar",
+      "md5": "0ac682178ba28ee69bf359d4d7014035",
+      "size": 25484321
     }
   }
 }
