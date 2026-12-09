@@ -1,25 +1,25 @@
 {
-  "version": "15.10.56",
-  "notes": "存储过程调试升级为步入语义：IF/WHILE 分支与循环体逐句停步、WHILE 每圈回条件行；TRY/CATCH 步入（出错跳 CATCH 首句、ERROR_*() 显示真实错误与行号、断点可打 CATCH 内）；GOTO 按标签跳转、RETURN 返回值在消息区展示；游标自动改写 GLOBAL 跨步存活；@@ROWCOUNT/@@ERROR/SCOPE_IDENTITY 跨步抢救保持；WHILE 单循环 1000 圈上限触限暂停可再放行、连续执行 3000 步自动暂停；停止调试自动回滚未提交事务。已知口径：无参 THROW; 降级为普通错误呈现；过程内 ROLLBACK 后变量按最近监视值重灌（近似）；游标变量 DECLARE @c CURSOR 不支持步进。",
-  "publishedAt": "2026-12-09T05:04:12Z",
+  "version": "15.10.57",
+  "notes": "过程窗脚本页布局优化：①调试下半区（结果/变量监视/消息）与编辑器之间改为可拖动分隔条，高度可自由调整（无调试会话时编辑器占满全高，会话开始下区默认高 190、结束自动还原）；②脚本页工具条改为左对齐显示；③分隔条上带折叠钮，点一下收起下区、再点一下恢复收起前的高度；④变量监视加「只看已变化」开关，打开后只显示最近一步发生变化的变量；⑤消息页签未读提示：会话中不在消息页签时新消息会在标题上累计未读数，切过去看后自动清除。",
+  "publishedAt": "2026-12-09T12:25:16Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.56/WcsToolBox.jar",
-      "md5": "09fc5b31e18700ca30671dccbfdbaa12",
-      "size": 16842267
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.57/WcsToolBox.jar",
+      "md5": "0ae99a3de0e0f49a250e821190bca0c6",
+      "size": 16962209
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.56/WcsToolBox.exe",
-      "md5": "3fecb2ab48997831a356f4c30d02e75a",
-      "size": 17015835
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.57/WcsToolBox.exe",
+      "md5": "aaaf0e0e04671260c08999b24c425d58",
+      "size": 17135777
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.56/WcsToolBox-Linux.jar",
-      "md5": "5d15ef58db21c44800d007cd911faa07",
-      "size": 25535962
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.57/WcsToolBox-Linux.jar",
+      "md5": "e303707ee87e310425c69f24ef5e8927",
+      "size": 25655904
     }
   }
 }
