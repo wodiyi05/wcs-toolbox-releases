@@ -1,25 +1,25 @@
 {
-  "version": "15.10.57",
-  "notes": "过程窗脚本页布局优化：①调试下半区（结果/变量监视/消息）与编辑器之间改为可拖动分隔条，高度可自由调整（无调试会话时编辑器占满全高，会话开始下区默认高 190、结束自动还原）；②脚本页工具条改为左对齐显示；③分隔条上带折叠钮，点一下收起下区、再点一下恢复收起前的高度；④变量监视加「只看已变化」开关，打开后只显示最近一步发生变化的变量；⑤消息页签未读提示：会话中不在消息页签时新消息会在标题上累计未读数，切过去看后自动清除。",
-  "publishedAt": "2026-12-09T12:25:16Z",
+  "version": "15.10.58",
+  "notes": "过程窗调试新增悬停看值：调试会话中停在某一步时，鼠标悬停在脚本编辑器里的 @变量上会弹出淡黄气泡，显示该变量当前值，格式「@变量 = 值 (类型)」；值为 NULL 显示 NULL，变量已声明但还没执行到声明的显示「尚未赋值」，长值自动截断不刷屏。值直接取变量监视的当前快照，悬停不额外查库；悬停在关键字、普通文本、字符串/注释里的 @ 字样、@@ROWCOUNT 这类系统函数名上不弹；无调试会话时不弹、会话结束即失效。其它功能与 V15.10.57 一致。",
+  "publishedAt": "2026-12-09T14:12:53Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.57/WcsToolBox.jar",
-      "md5": "0ae99a3de0e0f49a250e821190bca0c6",
-      "size": 16962209
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.58/WcsToolBox.jar",
+      "md5": "087c6d14fac72a5c6e0dceeb35712cad",
+      "size": 16964570
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.57/WcsToolBox.exe",
-      "md5": "aaaf0e0e04671260c08999b24c425d58",
-      "size": 17135777
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.58/WcsToolBox.exe",
+      "md5": "e6bdb7be14563b49a1907cdf69c9cb30",
+      "size": 17138138
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.57/WcsToolBox-Linux.jar",
-      "md5": "e303707ee87e310425c69f24ef5e8927",
-      "size": 25655904
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.58/WcsToolBox-Linux.jar",
+      "md5": "1984695d230aeac49288980b840415df",
+      "size": 25658265
     }
   }
 }
