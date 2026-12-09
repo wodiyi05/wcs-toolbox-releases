@@ -1,25 +1,25 @@
 {
-  "version": "15.10.54",
-  "notes": "网格过滤支持比较符：在任意网格的过滤框中，输入以比较符开头且后面是数字的条件（如 >1、>=2、<5、=3、<>1）时，数字列按数值大小过滤（修复分组统计「个数」列输 >1 结果全空的问题）；不带比较符的输入仍是原来的包含匹配，文字列行为不变。",
-  "publishedAt": "2026-12-07T07:51:43Z",
+  "version": "15.10.55",
+  "notes": "V15.10.55：存储过程窗新增步进调试（脚本页「调试执行」按钮）。专用连接逐句执行过程体：变量监视（只列已执行到声明的变量，刚变化的行橙底、值红字加粗）、结果/变量监视/消息三页签、行号槽单击设断点（红点）、当前句整段淡黄高亮＋槽内黄箭头、调试工具条继续(F5)/单步(F8)/停止；出错停在出错句并显示原文，跑完 OUTPUT 参数回填参数格。边界：IF/WHILE/BEGIN 等控制结构整段算一步、段内不逐句停；段内首次声明的变量、表变量与游标不跨步保持（监视里占位显示）；函数暂不支持调试；无调试会话时 F8 仍是原执行语义、普通执行路径不变。",
+  "publishedAt": "2026-12-09T00:58:27Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.54/WcsToolBox.jar",
-      "md5": "5e1fe48b6ffb34d29af100b8e340c4b4",
-      "size": 16792926
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.55/WcsToolBox.jar",
+      "md5": "3791baf84ac7acc3f83708326a1beb2a",
+      "size": 16824763
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.54/WcsToolBox.exe",
-      "md5": "789ff0c66912f05ca13a0cbf54547f4a",
-      "size": 16966494
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.55/WcsToolBox.exe",
+      "md5": "96b9d600e06c16285d1d580f300a2325",
+      "size": 16998331
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.54/WcsToolBox-Linux.jar",
-      "md5": "66767b167bef513dcceb1999f2a15ea7",
-      "size": 25486621
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.55/WcsToolBox-Linux.jar",
+      "md5": "3c2fa32a97fcb38679650547fd59e35e",
+      "size": 25518458
     }
   }
 }
