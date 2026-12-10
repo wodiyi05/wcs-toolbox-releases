@@ -1,25 +1,25 @@
 {
-  "version": "15.10.59",
-  "notes": "过程窗调试变量监视新增按变量名过滤：变量监视页签「只看已变化」旁加变量名过滤框，输入即按变量名子串过滤（包含、不区分大小写），与「只看已变化」叠加取交集；只过滤不重排，行序与变化高亮照常。过滤文本在同一会话内跨步保持、每步自动重新套用；新会话开始时过滤框清空、「只看已变化」回到默认关。其它功能与 V15.10.58 一致。",
-  "publishedAt": "2026-12-10T01:11:36Z",
+  "version": "15.10.60",
+  "notes": "过程窗调试下区支持拖动停靠：在下方停靠与右侧停靠之间抓页签栏拖动切换，松手按落点吸附（指针超过脚本区宽度 60% 到右侧、否则回下方），拖动中有半透明预览框指示落点。右侧停靠时调试面板竖置编辑器右侧贯通全高、分隔条可拖改宽（默认 520）；下方高（默认 190）、右侧宽与当前停靠侧都会记住，写入既有配置，下次开调试会话按上次的样子装配。.57 的折叠钮两个方向均可用，收起后编辑器占满、再点恢复收起前尺寸。会话中途切换停靠不影响调试（断点、单步、变量监视刷新照常），.59 的变量名过滤在右侧停靠下照常工作。其它功能与 V15.10.59 一致。",
+  "publishedAt": "2026-12-10T03:00:41Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.59/WcsToolBox.jar",
-      "md5": "bb045754e3af25bfcdb5670f5950b76c",
-      "size": 16866319
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.60/WcsToolBox.jar",
+      "md5": "2feaf248a45ddc0ff6eaa4c76e26699e",
+      "size": 16873326
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.59/WcsToolBox.exe",
-      "md5": "87344539839c6d86f8af3653680b8075",
-      "size": 17039887
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.60/WcsToolBox.exe",
+      "md5": "b508caed02132aab4de5e942f0aa70ca",
+      "size": 17046894
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.59/WcsToolBox-Linux.jar",
-      "md5": "9815dfa6bc1da0fde960a8e34b43434f",
-      "size": 25560014
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.60/WcsToolBox-Linux.jar",
+      "md5": "ff8749b2fbbd31a16f35ff62e29f9460",
+      "size": 25567021
     }
   }
 }
