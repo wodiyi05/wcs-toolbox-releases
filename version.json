@@ -1,25 +1,25 @@
 {
-  "version": "15.10.61",
-  "notes": "变量监视长值查看：当前值悬停气泡显示完整值（淡黄自动换行，NULL 显示 NULL、未赋值显示「尚未赋值」），双击任意行打开变量值查看窗（JSON 自动格式化、可滚动、可复制）；调试下区页签与过滤控件合并为一行（页签可滚动、过滤区固定），页签改名「监视」、勾选框改名「已变化」；过程窗与调试区页签条压矮（只减上下留白、字号不变）。",
-  "publishedAt": "2026-12-10T07:36:56Z",
+  "version": "15.10.62",
+  "notes": "过程窗与调试区页签条再压五分之二（字号不变）；调试期间自动隐藏脚本工具条（执行/调试执行/前后翻页/历史SQL），调试结束恢复；监视页签与变量名过滤框同高对齐，过滤框宽度减半；监视表头贴紧页签行。",
+  "publishedAt": "2026-12-10T11:31:27Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.61/WcsToolBox.jar",
-      "md5": "6a73e2bab7479b05e4daa962671bbfd8",
-      "size": 16887429
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.62/WcsToolBox.jar",
+      "md5": "c45b0ef8fba37750ef2dd671badea5a6",
+      "size": 16887793
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.61/WcsToolBox.exe",
-      "md5": "a8b66db11f59cffabdc2f6146ee2dbf3",
-      "size": 17060997
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.62/WcsToolBox.exe",
+      "md5": "5924f088b6de8640666bf624a0ec3748",
+      "size": 17061361
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.61/WcsToolBox-Linux.jar",
-      "md5": "bd9b44895735342e9c6dd5a6c8b22fb8",
-      "size": 25581124
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.62/WcsToolBox-Linux.jar",
+      "md5": "ea050ac704ec2e115c5ffe1a08496710",
+      "size": 25581488
     }
   }
 }
