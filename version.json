@@ -1,25 +1,25 @@
 {
-  "version": "15.10.63",
-  "notes": "过程窗脚本工具条新增「格式化」：一键按关键字大写、4 空格缩进、运算符空格规整当前脚本（有选区时只格式化选区，可 Ctrl+Z 撤销；字符串与注释内容不动）。",
-  "publishedAt": "2026-12-10T14:07:16Z",
+  "version": "15.10.64",
+  "notes": "「格式化」再进一步：挤在同一行的多个语句自动按语句换行（BEGIN/END、过程头参数、MERGE 子句逐行展开），其余口径不变。",
+  "publishedAt": "2026-12-11T06:31:07Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.63/WcsToolBox.jar",
-      "md5": "9176e04ec554dc163c9a2ec343b45513",
-      "size": 16897780
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.64/WcsToolBox.jar",
+      "md5": "e90c75396ed3fbb3ff9194459abd81c9",
+      "size": 16900247
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.63/WcsToolBox.exe",
-      "md5": "ba3ad8b1e31c04615103da8af2fada56",
-      "size": 17071348
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.64/WcsToolBox.exe",
+      "md5": "2aa03a51b82f0653dc37268519a4da76",
+      "size": 17073815
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.63/WcsToolBox-Linux.jar",
-      "md5": "1f6b5f712a006bbcc290cde4f5208e1f",
-      "size": 25591475
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.64/WcsToolBox-Linux.jar",
+      "md5": "d3c69126a46a611fbea070043ee450b3",
+      "size": 25593942
     }
   }
 }
