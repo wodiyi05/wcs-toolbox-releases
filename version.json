@@ -1,25 +1,25 @@
 {
-  "version": "15.10.65",
-  "notes": "字号改为下拉菜单：小/标准/大三档预设之外，可填 0.7–1.6 的自定义比例，改完即时生效并自动保存。",
-  "publishedAt": "2026-12-11T07:18:31Z",
+  "version": "15.10.66",
+  "notes": "删掉三处只占高度的行：过程窗底部提示、子窗切换条、独立窗口底部条，内容区更高",
+  "publishedAt": "2026-12-11T11:51:55Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.65/WcsToolBox.jar",
-      "md5": "22abc76341cbca077d6e941d7906e5a0",
-      "size": 16904236
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.66/WcsToolBox.jar",
+      "md5": "a6e13fa34af01b28f5fac6a25d1a5a9b",
+      "size": 16900944
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.65/WcsToolBox.exe",
-      "md5": "3a1e86d390e1a82722103907a3dec867",
-      "size": 17077804
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.66/WcsToolBox.exe",
+      "md5": "292a80d7623d0266d676ba41714eaff3",
+      "size": 17074512
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.65/WcsToolBox-Linux.jar",
-      "md5": "bcd49622182fab2d3ff81248b89e9b6e",
-      "size": 25597931
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.66/WcsToolBox-Linux.jar",
+      "md5": "598de8e6bc84bf90998bb555bfaaffe9",
+      "size": 25594639
     }
   }
 }
