@@ -1,25 +1,25 @@
 {
-  "version": "15.10.69",
-  "notes": "V15.10.69：修复 data 页列头整行消失（数据还在、列头没了）——网格用过列过滤后，若窗口/页签经历过关闭重开或弹出/插回，表头会被系统摘出过滤行，再次开关列过滤时列头随之消失；现已在重挂与开关过滤处自动修复表头归属，切表、重开、弹出插回后列头不再丢。另加界面异常留痕（写入 config/mssqltool/ui-error.log），若再遇到整页空白，请把该文件发回即可定位。",
-  "publishedAt": "2026-12-14T10:11:23Z",
+  "version": "15.10.70",
+  "notes": "V15.10.70：诊断留痕扩到全部模块——日志查询、PLC 模拟、文本编辑、进制转换、JSON 格式化、MsSqlTool 任一模块出小问题，都会自动把异常和出问题前的操作记录写进 config/mssqltool/ui-error.log，不用记自己点过什么，碰到问题把这个文件发回即可定位。此前遇到过的整页空白仍未复现，这次的留痕正是为抓它准备的，若再遇到同样发回该文件即可。",
+  "publishedAt": "2026-12-14T13:07:30Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.69/WcsToolBox.jar",
-      "md5": "d96bac0232323169b49bd941fc53deab",
-      "size": 16905352
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.70/WcsToolBox.jar",
+      "md5": "7e9bbad08f3e3d360d81bb8603e13770",
+      "size": 16902977
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.69/WcsToolBox.exe",
-      "md5": "f11ba2feaa7a8430879b59fe0c83611a",
-      "size": 17078920
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.70/WcsToolBox.exe",
+      "md5": "4a2adb119e3b28671f999543a074806a",
+      "size": 17076545
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.69/WcsToolBox-Linux.jar",
-      "md5": "56fb8418f90192624adbfe4a0e0375a9",
-      "size": 25599047
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.70/WcsToolBox-Linux.jar",
+      "md5": "90e75e421a3c6e8c75344e0fbae3086d",
+      "size": 25596672
     }
   }
 }
