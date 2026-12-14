@@ -1,25 +1,25 @@
 {
-  "version": "15.10.68",
-  "notes": "1. 对象列表过滤后右侧自动跟随：在存储过程/表/视图窗用列过滤（Ctrl+Q）筛选列表时，若原先选中的对象被过滤掉，右侧的参数/脚本/字段现自动切换到过滤结果的第一行（此前右侧仍停留在已被过滤掉的对象上）；2. 表格数据页单元格编辑补上右键菜单：双击单元格进入编辑、选中文字后点右键，现与参数格一致弹出菜单，可复制/粘贴所选文字（此前右键无任何菜单）。",
-  "publishedAt": "2026-12-14T04:41:34Z",
+  "version": "15.10.69",
+  "notes": "V15.10.69：修复 data 页列头整行消失（数据还在、列头没了）——网格用过列过滤后，若窗口/页签经历过关闭重开或弹出/插回，表头会被系统摘出过滤行，再次开关列过滤时列头随之消失；现已在重挂与开关过滤处自动修复表头归属，切表、重开、弹出插回后列头不再丢。另加界面异常留痕（写入 config/mssqltool/ui-error.log），若再遇到整页空白，请把该文件发回即可定位。",
+  "publishedAt": "2026-12-14T10:11:23Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.68/WcsToolBox.jar",
-      "md5": "e250e26e663ce2926422d2776e45a38b",
-      "size": 16901217
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.69/WcsToolBox.jar",
+      "md5": "d96bac0232323169b49bd941fc53deab",
+      "size": 16905352
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.68/WcsToolBox.exe",
-      "md5": "6ddeb1b3849672157be6d8803a7212d6",
-      "size": 17074785
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.69/WcsToolBox.exe",
+      "md5": "f11ba2feaa7a8430879b59fe0c83611a",
+      "size": 17078920
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.68/WcsToolBox-Linux.jar",
-      "md5": "691b008d1124cc4f585dd80d3b4cc945",
-      "size": 25594912
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.69/WcsToolBox-Linux.jar",
+      "md5": "56fb8418f90192624adbfe4a0e0375a9",
+      "size": 25599047
     }
   }
 }
