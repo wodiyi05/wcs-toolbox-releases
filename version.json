@@ -1,25 +1,25 @@
 {
-  "version": "15.10.66",
-  "notes": "删掉三处只占高度的行：过程窗底部提示、子窗切换条、独立窗口底部条，内容区更高",
-  "publishedAt": "2026-12-11T11:51:55Z",
+  "version": "15.10.67",
+  "notes": "数据连接窗高度由 720 缩小 1/7 至 617（应用户要求，历史列表可视约 6 行），其余无变化。",
+  "publishedAt": "2026-12-14T00:24:19Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.66/WcsToolBox.jar",
-      "md5": "a6e13fa34af01b28f5fac6a25d1a5a9b",
-      "size": 16900944
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.67/WcsToolBox.jar",
+      "md5": "6316b4167bfaaa14a65380aed50a061c",
+      "size": 16900970
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.66/WcsToolBox.exe",
-      "md5": "292a80d7623d0266d676ba41714eaff3",
-      "size": 17074512
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.67/WcsToolBox.exe",
+      "md5": "d4a38acacbb8baa401633d7544f88d5a",
+      "size": 17074538
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.66/WcsToolBox-Linux.jar",
-      "md5": "598de8e6bc84bf90998bb555bfaaffe9",
-      "size": 25594639
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.67/WcsToolBox-Linux.jar",
+      "md5": "09e81ae0dffe2e260e49367de9bddeed",
+      "size": 25594665
     }
   }
 }
