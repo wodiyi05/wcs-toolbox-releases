@@ -1,25 +1,25 @@
 {
-  "version": "15.10.70",
-  "notes": "V15.10.70：诊断留痕扩到全部模块——日志查询、PLC 模拟、文本编辑、进制转换、JSON 格式化、MsSqlTool 任一模块出小问题，都会自动把异常和出问题前的操作记录写进 config/mssqltool/ui-error.log，不用记自己点过什么，碰到问题把这个文件发回即可定位。此前遇到过的整页空白仍未复现，这次的留痕正是为抓它准备的，若再遇到同样发回该文件即可。",
-  "publishedAt": "2026-12-14T13:07:30Z",
+  "version": "15.10.71",
+  "notes": "V15.10.71：新增两个模块。①「HTTP测试」（简易 Postman）：选 GET/POST/PUT/DELETE、填地址、加请求头、贴 JSON 请求体，点发送看状态码、耗时和返回内容；常测的接口可存收藏、每次发送自动记历史，都保存在本地 config 目录，下次打开点一下就接着测。②「HTTP服务」（模拟服务端）：填端口开始监听，别的系统发过来的请求会逐条记下（方法、路径、请求头、请求体都能看），并按你设好的状态码、延迟和回复体统一回复，改完即时生效、不用重启监听——用它假装 WMS 或客户系统，测网关往外发的通道。两个模块都是可拆卸页签、可弹出独立窗口，跟随字号与主题，并纳入全模块诊断留痕。",
+  "publishedAt": "2026-12-15T09:32:13Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.70/WcsToolBox.jar",
-      "md5": "7e9bbad08f3e3d360d81bb8603e13770",
-      "size": 16902977
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.71/WcsToolBox.jar",
+      "md5": "477ce0b55bd92f5d0cc4baa1f69e3706",
+      "size": 16935734
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.70/WcsToolBox.exe",
-      "md5": "4a2adb119e3b28671f999543a074806a",
-      "size": 17076545
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.71/WcsToolBox.exe",
+      "md5": "3fc44f6d3376edb935911f5fea586dc2",
+      "size": 17109302
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.70/WcsToolBox-Linux.jar",
-      "md5": "90e75e421a3c6e8c75344e0fbae3086d",
-      "size": 25596672
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.71/WcsToolBox-Linux.jar",
+      "md5": "948021635e4c307f9cd244fcccbd8cd7",
+      "size": 25629429
     }
   }
 }
