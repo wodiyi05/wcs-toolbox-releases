@@ -1,25 +1,25 @@
 {
-  "version": "15.10.71",
-  "notes": "V15.10.71：新增两个模块。①「HTTP测试」（简易 Postman）：选 GET/POST/PUT/DELETE、填地址、加请求头、贴 JSON 请求体，点发送看状态码、耗时和返回内容；常测的接口可存收藏、每次发送自动记历史，都保存在本地 config 目录，下次打开点一下就接着测。②「HTTP服务」（模拟服务端）：填端口开始监听，别的系统发过来的请求会逐条记下（方法、路径、请求头、请求体都能看），并按你设好的状态码、延迟和回复体统一回复，改完即时生效、不用重启监听——用它假装 WMS 或客户系统，测网关往外发的通道。两个模块都是可拆卸页签、可弹出独立窗口，跟随字号与主题，并纳入全模块诊断留痕。",
-  "publishedAt": "2026-12-15T09:32:13Z",
+  "version": "15.10.72",
+  "notes": "V15.10.72：修两个真机问题。①查找/替换搜错窗：开着多个存储过程窗时，在先打开的窗里查找会跑到别的编辑器文本里搜、必然报未找到（替换也有改错文本的风险）；已改为按当前所在窗对号查找，哪个窗都不属就明确提示，不再偷偷去别处搜。独立版同步同修（V1.7.88）。②编辑器关键字后面的空格看起来粘连（SELECT TOP 显示成 SELECTTOP 这类）：文本本身没坏，是粗体关键字字宽量错了一格、后面的字画进了空格的位置；已改用量画一致的分数度量。更新后请在真机看一眼 SELECT、INSERT 这类行的间距是否恢复正常。",
+  "publishedAt": "2026-12-16T04:35:03Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.71/WcsToolBox.jar",
-      "md5": "477ce0b55bd92f5d0cc4baa1f69e3706",
-      "size": 16935734
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.72/WcsToolBox.jar",
+      "md5": "a90cbf8db5342a9600f307ec9b636d1b",
+      "size": 16935781
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.71/WcsToolBox.exe",
-      "md5": "3fc44f6d3376edb935911f5fea586dc2",
-      "size": 17109302
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.72/WcsToolBox.exe",
+      "md5": "dc35ed11e1d051c375f1f8cee73b940d",
+      "size": 17109349
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.71/WcsToolBox-Linux.jar",
-      "md5": "948021635e4c307f9cd244fcccbd8cd7",
-      "size": 25629429
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.72/WcsToolBox-Linux.jar",
+      "md5": "fd8e0ba5f048d0e03f0f67c74fb6e5d9",
+      "size": 25629476
     }
   }
 }
