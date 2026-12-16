@@ -1,25 +1,25 @@
 {
-  "version": "15.10.72",
-  "notes": "V15.10.72：修两个真机问题。①查找/替换搜错窗：开着多个存储过程窗时，在先打开的窗里查找会跑到别的编辑器文本里搜、必然报未找到（替换也有改错文本的风险）；已改为按当前所在窗对号查找，哪个窗都不属就明确提示，不再偷偷去别处搜。独立版同步同修（V1.7.88）。②编辑器关键字后面的空格看起来粘连（SELECT TOP 显示成 SELECTTOP 这类）：文本本身没坏，是粗体关键字字宽量错了一格、后面的字画进了空格的位置；已改用量画一致的分数度量。更新后请在真机看一眼 SELECT、INSERT 这类行的间距是否恢复正常。",
-  "publishedAt": "2026-12-16T04:35:03Z",
+  "version": "15.10.73",
+  "notes": "V15.10.73：检查更新加系统代理自动兜底。直连优先、直连失败才自动借用电脑上已设的系统代理（如 Clash 的系统代理开关）重连一次；没有代理的环境行为与以前完全一致。现场实施工程师在直通网络升级不受影响；像代理软件开着但直连被掐的环境，点检查更新可自愈。",
+  "publishedAt": "2026-12-16T07:02:35Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.72/WcsToolBox.jar",
-      "md5": "a90cbf8db5342a9600f307ec9b636d1b",
-      "size": 16935781
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.73/WcsToolBox.jar",
+      "md5": "0bf750db89cba84083f87e17fb3eed7e",
+      "size": 16936984
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.72/WcsToolBox.exe",
-      "md5": "dc35ed11e1d051c375f1f8cee73b940d",
-      "size": 17109349
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.73/WcsToolBox.exe",
+      "md5": "8f8f3cb102c998ab442f36e864d9e6a6",
+      "size": 17110552
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.72/WcsToolBox-Linux.jar",
-      "md5": "fd8e0ba5f048d0e03f0f67c74fb6e5d9",
-      "size": 25629476
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.73/WcsToolBox-Linux.jar",
+      "md5": "6d446baa7c05f880e918444e10663877",
+      "size": 25630679
     }
   }
 }
