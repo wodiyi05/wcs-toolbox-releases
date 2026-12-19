@@ -1,25 +1,25 @@
 {
-  "version": "15.10.73",
-  "notes": "V15.10.73：检查更新加系统代理自动兜底。直连优先、直连失败才自动借用电脑上已设的系统代理（如 Clash 的系统代理开关）重连一次；没有代理的环境行为与以前完全一致。现场实施工程师在直通网络升级不受影响；像代理软件开着但直连被掐的环境，点检查更新可自愈。",
-  "publishedAt": "2026-12-16T07:02:35Z",
+  "version": "15.10.74",
+  "notes": "V15.10.74：修复存储过程脚本执行记录漏进 SQL 窗。在存储过程窗执行脚本（F8 编译/ALTER）后，执行记录不再写进 SQL 窗——SQL 窗不会再多出结果页签、状态栏也不会被覆写；对象树执行对话框的执行同样不再漏进 SQL 窗。存储过程窗自身的最后编译时间刷新、脚本版本记录、带参执行的输出回填均不受影响。",
+  "publishedAt": "2026-12-19T07:19:55Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.73/WcsToolBox.jar",
-      "md5": "0bf750db89cba84083f87e17fb3eed7e",
-      "size": 16936984
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.74/WcsToolBox.jar",
+      "md5": "3a4d3793c0059846f561a8affc9cd5f9",
+      "size": 16937109
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.73/WcsToolBox.exe",
-      "md5": "8f8f3cb102c998ab442f36e864d9e6a6",
-      "size": 17110552
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.74/WcsToolBox.exe",
+      "md5": "321e4df4a009937607320c59a8698068",
+      "size": 17110677
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.73/WcsToolBox-Linux.jar",
-      "md5": "6d446baa7c05f880e918444e10663877",
-      "size": 25630679
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.74/WcsToolBox-Linux.jar",
+      "md5": "e6cae93da9f024ee86e218ad0bf50055",
+      "size": 25630804
     }
   }
 }
