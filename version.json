@@ -1,25 +1,25 @@
 {
-  "version": "15.10.75",
-  "notes": "V15.10.75：修复在线更新最后一步「替换并重启」失效。旧机制靠批处理脚本完成替换，在中文安装路径下脚本内的路径会乱码、且脚本可能被拦截而完全不执行，表现为更新下载完、程序退出后既不换版也不重开。本版把替换改为程序内置的 Java 助手完成（不再用批处理脚本）：等待旧程序退出后逐个换入新文件（旧文件留 .bak 可回滚），换完自动重新打开新版，全过程记日志于 update/apply.log；上次更新未生效时下次启动会弹窗提示，不再静默。另外修正：安装目录里没有 WcsToolBox.jar 时更新不再多配一份 jar。",
-  "publishedAt": "2026-12-21T04:02:36Z",
   "assets": {
-    "winJar": {
-      "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.75/WcsToolBox.jar",
-      "md5": "facec1799fc2fa48aec27e58b452ff3d",
-      "size": 16941601
+    "linuxJar": {
+      "md5": "ae37fb75531a884202afee0d3e53ce28",
+      "name": "WcsToolBox-Linux.jar",
+      "size": 25635296,
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.76/WcsToolBox-Linux.jar"
     },
     "winExe": {
+      "md5": "d84da43de6a0812167ebe0db6f53d0c0",
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.75/WcsToolBox.exe",
-      "md5": "f070ae0c184b2e788363e72d7549542f",
-      "size": 17115169
+      "size": 17115169,
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.76/WcsToolBox.exe"
     },
-    "linuxJar": {
-      "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.75/WcsToolBox-Linux.jar",
-      "md5": "ea3fffad7e4483939114c23b03161a7b",
-      "size": 25635296
+    "winJar": {
+      "md5": "c2ad14599c162298c33eaff45e7eb00d",
+      "name": "WcsToolBox.jar",
+      "size": 16941601,
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.76/WcsToolBox.jar"
     }
-  }
+  },
+  "notes": "V15.10.76：无功能变化。本版专为验证 V15.10.75 新的在线更新机制而发布——用 V15.10.75 在程序内点『检查更新』升到本版，若能自动完成下载、替换并重新打开，即新机制全链通过。",
+  "publishedAt": "2026-12-21T07:31:40Z",
+  "version": "15.10.76"
 }
