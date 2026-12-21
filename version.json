@@ -1,25 +1,25 @@
 {
-  "version": "15.10.74",
-  "notes": "V15.10.74：修复存储过程脚本执行记录漏进 SQL 窗。在存储过程窗执行脚本（F8 编译/ALTER）后，执行记录不再写进 SQL 窗——SQL 窗不会再多出结果页签、状态栏也不会被覆写；对象树执行对话框的执行同样不再漏进 SQL 窗。存储过程窗自身的最后编译时间刷新、脚本版本记录、带参执行的输出回填均不受影响。",
-  "publishedAt": "2026-12-19T07:19:55Z",
+  "version": "15.10.75",
+  "notes": "V15.10.75：修复在线更新最后一步「替换并重启」失效。旧机制靠批处理脚本完成替换，在中文安装路径下脚本内的路径会乱码、且脚本可能被拦截而完全不执行，表现为更新下载完、程序退出后既不换版也不重开。本版把替换改为程序内置的 Java 助手完成（不再用批处理脚本）：等待旧程序退出后逐个换入新文件（旧文件留 .bak 可回滚），换完自动重新打开新版，全过程记日志于 update/apply.log；上次更新未生效时下次启动会弹窗提示，不再静默。另外修正：安装目录里没有 WcsToolBox.jar 时更新不再多配一份 jar。",
+  "publishedAt": "2026-12-21T04:02:36Z",
   "assets": {
     "winJar": {
       "name": "WcsToolBox.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.74/WcsToolBox.jar",
-      "md5": "3a4d3793c0059846f561a8affc9cd5f9",
-      "size": 16937109
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.75/WcsToolBox.jar",
+      "md5": "facec1799fc2fa48aec27e58b452ff3d",
+      "size": 16941601
     },
     "winExe": {
       "name": "WcsToolBox.exe",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.74/WcsToolBox.exe",
-      "md5": "321e4df4a009937607320c59a8698068",
-      "size": 17110677
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.75/WcsToolBox.exe",
+      "md5": "f070ae0c184b2e788363e72d7549542f",
+      "size": 17115169
     },
     "linuxJar": {
       "name": "WcsToolBox-Linux.jar",
-      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.74/WcsToolBox-Linux.jar",
-      "md5": "e6cae93da9f024ee86e218ad0bf50055",
-      "size": 25630804
+      "url": "https://github.com/wodiyi05/wcs-toolbox-releases/releases/download/v15.10.75/WcsToolBox-Linux.jar",
+      "md5": "ea3fffad7e4483939114c23b03161a7b",
+      "size": 25635296
     }
   }
 }
